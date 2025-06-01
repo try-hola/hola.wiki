@@ -9,7 +9,7 @@ The App action group manages the complete lifecycle of applications, from creati
 
 | Action | CLI Command | API Endpoint | Description |
 |--------|------------|-------------|-------------|
-| Create | | `POST /api/apps` | Create a new application without deploying |
+| [Create](App-Action:-Create) | | `POST /api/apps` | Create a new application without deploying |
 | Deploy | | `POST /api/apps/deploy` | Deploy an application |
 | List | | `GET /api/apps` | List all applications |
 | Get | | `GET /api/apps/{name}` | Get details about a specific application |
